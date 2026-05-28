@@ -1,7 +1,7 @@
 import { compile } from "@mdx-js/mdx";
 import dedent from "dedent";
 
-import recmaMdxHtmlOverride, { type HtmlOverrideOptions } from "../src";
+import recmaMdxHtmlOverride, { type HtmlOverrideOptions } from "../src/index.js";
 
 describe("recma-mdx-html-override, output is function-body, without plugin, jsx is true", () => {
   // ******************************************
